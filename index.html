@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surpresa para você!</title>
+    <style>
+        body {
+            background-color: #ff00ff;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Comic Sans MS', cursive;
+            overflow: hidden;
+        }
+        h1 { font-size: 50px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <h1>PREPARA O CORAÇÃO...</h1>
+
+    <script>
+        // Função que gera os alertas infinitos
+        function iniciarZoeira() {
+            // Um pequeno delay para o navegador não travar de imediato
+            setTimeout(() => {
+                while(true) {
+                    alert("VOCÊ É GAY! 🌈");
+                }
+            }, 500);
+        }
+
+        // Inicia assim que a página carregar
+        window.onload = iniciarZoeira;
+    </script>
+</body>
+</html>
